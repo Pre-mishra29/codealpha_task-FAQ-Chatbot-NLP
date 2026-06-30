@@ -1,0 +1,8 @@
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;
+background:linear-gradient(135deg,#1e3c72,#2a5298);font-family:Arial}
+.card{width:600px;background:white;border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+h1{text-align:center}.row{display:flex;gap:10px}
+#chat{height:400px;overflow:auto;border:1px solid #ddd;border-radius:10px;padding:10px;margin:15px 0;background:#f8f9fa}
+input{flex:1;padding:12px;border-radius:8px;border:1px solid #ccc}
+button{padding:12px 20px;border:none;border-radius:8px;background:#2a5298;color:#fff;cursor:pointer}
+.u,.b{padding:10px;margin:8px;border-radius:10px}.u{background:#dbeafe}.b{background:#dcfce7}

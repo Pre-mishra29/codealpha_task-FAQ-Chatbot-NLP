@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><title>FAQ Chatbot</title>
+<link rel='stylesheet' href='/static/style.css'></head><body>
+<div class='card'><h1>🤖 Smart FAQ Chatbot</h1>
+<div id='chat'></div>
+<div class='row'><input id='msg' placeholder='Ask about AI, ML, Python...'><button onclick='send()'>Send</button></div>
+</div>
+<script>
+async function send(){
+let m=document.getElementById('msg').value;
+if(!m.trim())return;
+let c=document.getElementById('chat');
+c.innerHTML+=`<div class='u'>🧑 ${m}</div>`;
+let r=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:m})});
+let d=await r.json();
+c.innerHTML+=`<div class='b'>🤖 ${d.response}</div>`;
+document.getElementById('msg').value='';
+c.scrollTop=c.scrollHeight;
+}
+</script></body></html>
